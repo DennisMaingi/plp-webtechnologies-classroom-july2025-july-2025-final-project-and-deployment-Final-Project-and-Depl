@@ -1,73 +1,73 @@
-# Welcome to your Lovable project
+# 🌐 Personal Portfolio Website
 
-## Project info
+Welcome to my **Portfolio Website** — a responsive, multi-page site built with **HTML5**, **CSS3**, and **JavaScript**, designed to showcase my skills, projects, and experience as a web developer.
 
-**URL**: https://lovable.dev/projects/bc5186fa-62be-45c2-a6b2-b434acbb3376
+## 🚀 Live Demo
 
-## How can I edit this code?
+🔗 [View the Live Site Here](https://proffessional-portfoliowk8.vercel.app/)  
 
-There are several ways of editing your application.
 
-**Use Lovable**
+---
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/bc5186fa-62be-45c2-a6b2-b434acbb3376) and start prompting.
+## 📄 Table of Contents
 
-Changes made via Lovable will be committed automatically to this repo.
+- [About the Project](#about-the-project)
+- [Pages & Features](#pages--features)
+- [Tech Stack](#tech-stack)
+- [Folder Structure](#folder-structure)
+- [Setup & Deployment](#setup--deployment)
+- [Contact](#contact)
 
-**Use your preferred IDE**
+---
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+## 🧩 About the Project
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+This project was created as the final assignment for a web development course. It brings together everything I’ve learned: from semantic HTML and responsive design to JavaScript interactivity and deployment.
 
-Follow these steps:
+**Purpose:**  
+To provide a central online presence where visitors can explore my background, view my projects, and get in touch.
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+---
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+## 📄 Pages & Features
 
-# Step 3: Install the necessary dependencies.
-npm i
+| Page     | Description |
+|----------|-------------|
+| **Home** | A welcoming introduction with a brief overview and featured highlights. |
+| **About** | Details about me, my skills, and a downloadable resume. |
+| **Projects** | A gallery of selected work with descriptions and links. |
+| **Contact** | A contact form and social media links. |
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
-```
+**Features:**
 
-**Edit a file directly in GitHub**
+- Responsive design for all devices
+- Smooth scrolling navigation
+- Interactive form with JavaScript validation
+- Modular and maintainable file structure
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+---
 
-**Use GitHub Codespaces**
+## 🛠️ Tech Stack
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+- **HTML5** – Semantic markup
+- **CSS3** – Flexbox/Grid, animations, and responsive design
+- **JavaScript** – DOM manipulation, form validation, menu toggles
+- **Git & GitHub** – Version control and source hosting
+- **GitHub Pages / Netlify / Vercel** – Live deployment
 
-## What technologies are used for this project?
+---
 
-This project is built with:
+## 📁 Folder Structure
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/bc5186fa-62be-45c2-a6b2-b434acbb3376) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+portfolio/
+├── index.html
+├── about.html
+├── projects.html
+├── contact.html
+├── css/
+│ └── style.css
+├── js/
+│ └── script.js
+├── images/
+│ └── (project thumbnails, profile image, etc.)
+└── README.md
